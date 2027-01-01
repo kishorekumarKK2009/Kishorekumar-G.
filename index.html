@@ -938,4 +938,9 @@ p.animate([{translate:'0 0',rotate:'0deg'},{translate:`${x*.7}px ${y}px`,rotate:
 })();
 </script>
 <style>a.more{display:block;width:max-content;font-weight:600;border-bottom:1px solid var(--ink)}</style>
+<style>#work .card.proj{cursor:pointer}#work .card>a.more{position:relative;z-index:5}</style>
+<script>
+// clicking a project card or its button opens that project page
+document.querySelectorAll('#work .card.proj').forEach(c=>c.addEventListener('click',e=>{const a=c.querySelector('a.more');if(a&&!e.target.closest('a,button,summary,details'))a.click()}));
+</script>
 </body></html>
